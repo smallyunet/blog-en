@@ -1,8 +1,6 @@
-https://en.smallyu.net/2026/06/04/Programmers%20Swept%20Along%20by%20AI%20Tools/
 https://en.smallyu.net/about/index.html
 https://en.smallyu.net/2026/07/05/Sharing%20a%20Polymarket%20BTC%205-Minute%20Strategy/
 https://en.smallyu.net/2025/05/11/Want%20to%20Develop%20a%20Minimal%20EVM%20Virtual%20Machine/
-https://en.smallyu.net/2026/08/03/How%20PySonar2%20Helps%20AI%20Save%20Tokens/
 https://en.smallyu.net/2025/07/08/what-i-learned-from-yin-wangs-computer-science-video-course/
 https://en.smallyu.net/2026/01/13/why-decentralized-cross-chain-bridges-are-impossible/
 https://en.smallyu.net/2025/10/24/what-is-the-fatal-flaw-of-ethereum-aa-wallets/
@@ -106,7 +104,6 @@ https://en.smallyu.net/2025/08/01/Analysis%20of%20the%20Psyche%20Network%20Proje
 https://en.smallyu.net/2026/05/31/What%20Is%20the%20Bitcoin%20Community%20Discussing%20About%20Quantum%20Computing/
 https://en.smallyu.net/2025/04/12/People%20Who%20Hype%20Cursor%20Usually%20Lack%20Technical%20Skills/
 https://en.smallyu.net/2023/03/30/Don't%20Underestimate%20ChatGPT/
-https://en.smallyu.net/2026/06/18/AI%20Agent%20Kanban%20Board/
 https://en.smallyu.net/micro-blog/index.html
 https://en.smallyu.net/tags/index.html
 https://en.smallyu.net/micro-blog/2020.json
